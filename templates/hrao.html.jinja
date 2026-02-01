@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{{ title }}</title>
+  <style>
+    body { font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif; margin: 0; padding: 0; line-height: 1.4; }
+    header { padding: 24px; border-bottom: 1px solid #e5e5e5; }
+    main { padding: 24px; max-width: 980px; }
+    code { background: #f6f6f6; padding: 2px 6px; border-radius: 6px; }
+    .links a { margin-right: 12px; }
+    table { width: 100%; border-collapse: collapse; margin-top: 16px; }
+    th, td { border: 1px solid #e5e5e5; padding: 10px; vertical-align: top; }
+    th { background: #fafafa; text-align: left; }
+    .muted { color: #666; }
+    .pill { display:inline-block; padding:2px 8px; border:1px solid #e5e5e5; border-radius: 999px; background:#fafafa; margin-right:6px; font-size: 12px; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>{{ heading }}</h1>
+
+    {% if ontology_comment %}
+      <p class="muted">{{ ontology_comment }}</p>
+    {% endif %}
+
+    {% if ontology_uri %}
+      <p class="muted">Ontology IRI: <code class="mono">{{ ontology_uri }}</code></p>
+    {% endif %}
+
+    <div class="links">
+      <a href="{{ docs_ttl_path }}">Turtle (TTL)</a>
+      <a href="{{ docs_rdf_path }}">RDF/XML</a>
+      <a href="{{ docs_jsonld_path }}">JSON-LD</a>
+    </div>
+  </header>
+
+  <main>
+    <h2>Namespace</h2>
+    <p>Term namespace: <code class="mono">{{ prefix }}:</code> (see prefixes below)</p>
+
+    <h3>Prefixes</h3>
+    <pre class="mono" style="background:#f6f6f6; padding:12px; border-radius:10px; overflow:auto;">{{ prefixes_block }}</pre>
+
+    <h2>Terms</h2>
+
+    {% if properties and properties|length > 0 %}
+      <table>
+        <thead>
+          <tr>
+            <th>Term</th>
+            <th>Description</th>
+            <th>Type / Domain / Range</th>
+          </tr>
+        </thead>
+        <tbody>
+          {% for p in properties %}
+          <tr id="{{ p.anchor }}">
+            <td>
+              <div><strong>{{ prefix }}:{{ p.anchor }}</strong></div>
+              <div class="muted"><code class="mono">{{ p.uri }}</code></div>
+            </td>
+
+            <td>
+              {% if p.comment_full %}
+                {{ p.comment_full }}
+              {% else %}
+                <span class="muted">(no comment)</span>
+              {% endif %}
+            </td>
+
+            <td>
+              <div>
+                <span class="pill">owl:ObjectProperty</span>
+                {% if p.is_symmetric %}<span class="pill">owl:SymmetricProperty</span>{% endif %}
+                {% if p.is_transitive %}<span class="pill">owl:TransitiveProperty</span>{% endif %}
+              </div>
+
+              {% if p.domain %}<div><strong>Domain</strong>: <code class="mono">{{ p.domain }}</code></div>{% endif %}
+              {% if p.range %}<div><strong>Range</strong>: <code class="mono">{{ p.range }}</code></div>{% endif %}
+              {% if p.inverse %}<div><strong>Inverse</strong>: <code class="mono">{{ p.inverse }}</code></div>{% endif %}
+            </td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    {% else %}
+      <p class="muted">No terms were extracted. Check if the TTL contains owl:ObjectProperty declarations and rdfs:label/rdfs:comment.</p>
+    {% endif %}
+  </main>
+</body>
+</html>

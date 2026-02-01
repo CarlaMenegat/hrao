@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+>
+  <rdf:Description rdf:about="https://carlamenegat.github.io/hrao/hrao#commanded">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">commanded</rdfs:label>
+    <rdfs:comment xml:lang="en">Links a person who commanded to the person who was commanded.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://xmlns.com/foaf/0.1/Person"/>
+    <rdfs:range rdf:resource="http://xmlns.com/foaf/0.1/Person"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://carlamenegat.github.io/hrao/hrao#subordinateTo">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">subordinate to</rdfs:label>
+    <rdfs:comment xml:lang="en">Links a person to the person/agent they were subordinate to.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://xmlns.com/foaf/0.1/Person"/>
+    <rdfs:range rdf:resource="http://xmlns.com/foaf/0.1/Person"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://carlamenegat.github.io/hrao/hrao#participatedInEvent">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">participated in event</rdfs:label>
+    <rdfs:comment xml:lang="en">Links a person to an event in which they participated.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://xmlns.com/foaf/0.1/Person"/>
+    <rdfs:range rdf:resource="https://www.ica.org/standards/RiC/ontology#Event"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://carlamenegat.github.io/hrao/hrao#causedDeathOf">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">caused death of</rdfs:label>
+    <rdfs:comment xml:lang="en">Links a person to an agent whose death they caused.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://xmlns.com/foaf/0.1/Person"/>
+    <rdfs:range rdf:resource="http://xmlns.com/foaf/0.1/Agent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://carlamenegat.github.io/hrao/">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <rdfs:label xml:lang="en">HRAO — Historical Relations and Agents Ontology</rdfs:label>
+    <rdfs:comment xml:lang="en">A vocabulary for describing historical relationships and agency focus in Latin-America XIX century, created for Varela Digital project.</rdfs:comment>
+    <rdfs:seeAlso rdf:resource="https://carlamenegat.github.io/VarelaDigital/"/>
+    <owl:versionIRI rdf:resource="https://carlamenegat.github.io/hrao/hrao_declaration.ttl"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://carlamenegat.github.io/hrao/hrao#servedUnder">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">served under</rdfs:label>
+    <rdfs:comment xml:lang="en">Links a person to the superior person they served under.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://xmlns.com/foaf/0.1/Person"/>
+    <rdfs:range rdf:resource="http://xmlns.com/foaf/0.1/Person"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://xmlns.com/foaf/0.1/Organization">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://carlamenegat.github.io/hrao/hrao#wasImprisonedBy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">was imprisoned by</rdfs:label>
+    <rdfs:comment xml:lang="en">Links a person to the agent responsible for their imprisonment.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://xmlns.com/foaf/0.1/Person"/>
+    <rdfs:range rdf:resource="http://xmlns.com/foaf/0.1/Agent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://xmlns.com/foaf/0.1/Person">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://carlamenegat.github.io/hrao/hrao#requestedIntercession">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">requested intercession</rdfs:label>
+    <rdfs:comment xml:lang="en">Links a person to another person from whom they requested intercession.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://xmlns.com/foaf/0.1/Person"/>
+    <rdfs:range rdf:resource="http://xmlns.com/foaf/0.1/Person"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://carlamenegat.github.io/hrao/hrao#alignedWith">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">aligned with</rdfs:label>
+    <rdfs:comment xml:lang="en">Links a person to an organization or collective they are aligned with.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://xmlns.com/foaf/0.1/Person"/>
+    <rdfs:range rdf:resource="http://xmlns.com/foaf/0.1/Organization"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://carlamenegat.github.io/hrao/hrao#compadreOf">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">compadre of</rdfs:label>
+    <rdfs:comment xml:lang="en">Links two people connected by a compadrio relation.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://xmlns.com/foaf/0.1/Person"/>
+    <rdfs:range rdf:resource="http://xmlns.com/foaf/0.1/Person"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://www.ica.org/standards/RiC/ontology#Event">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+</rdf:RDF>

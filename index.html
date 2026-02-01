@@ -1,0 +1,322 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>HRAO — Historical Relations and Agents Ontology</title>
+  <style>
+    body { font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif; margin: 0; padding: 0; line-height: 1.4; }
+    header { padding: 24px; border-bottom: 1px solid #e5e5e5; }
+    main { padding: 24px; max-width: 980px; }
+    code { background: #f6f6f6; padding: 2px 6px; border-radius: 6px; }
+    .links a { margin-right: 12px; }
+    table { width: 100%; border-collapse: collapse; margin-top: 16px; }
+    th, td { border: 1px solid #e5e5e5; padding: 10px; vertical-align: top; }
+    th { background: #fafafa; text-align: left; }
+    .muted { color: #666; }
+    .pill { display:inline-block; padding:2px 8px; border:1px solid #e5e5e5; border-radius: 999px; background:#fafafa; margin-right:6px; font-size: 12px; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>HRAO — Historical Relations and Agents Ontology</h1>
+
+    
+      <p class="muted">A vocabulary for describing historical relationships and agency focus in Latin-America XIX century, created for Varela Digital project.</p>
+    
+
+    
+      <p class="muted">Ontology IRI: <code class="mono">https://carlamenegat.github.io/hrao/</code></p>
+    
+
+    <div class="links">
+      <a href="docs/hrao_declaration.ttl">Turtle (TTL)</a>
+      <a href="docs/hrao.rdf">RDF/XML</a>
+      <a href="docs/hrao.jsonld">JSON-LD</a>
+    </div>
+  </header>
+
+  <main>
+    <h2>Namespace</h2>
+    <p>Term namespace: <code class="mono">hrao:</code> (see prefixes below)</p>
+
+    <h3>Prefixes</h3>
+    <pre class="mono" style="background:#f6f6f6; padding:12px; border-radius:10px; overflow:auto;">brick: https://brickschema.org/schema/Brick#
+csvw: http://www.w3.org/ns/csvw#
+dc: http://purl.org/dc/elements/1.1/
+dcam: http://purl.org/dc/dcam/
+dcat: http://www.w3.org/ns/dcat#
+dcmitype: http://purl.org/dc/dcmitype/
+dcterms: http://purl.org/dc/terms/
+doap: http://usefulinc.com/ns/doap#
+foaf: http://xmlns.com/foaf/0.1/
+geo: http://www.opengis.net/ont/geosparql#
+hrao: https://carlamenegat.github.io/hrao/hrao#
+odrl: http://www.w3.org/ns/odrl/2/
+org: http://www.w3.org/ns/org#
+owl: http://www.w3.org/2002/07/owl#
+prof: http://www.w3.org/ns/dx/prof/
+prov: http://www.w3.org/ns/prov#
+qb: http://purl.org/linked-data/cube#
+rdf: http://www.w3.org/1999/02/22-rdf-syntax-ns#
+rdfs: http://www.w3.org/2000/01/rdf-schema#
+rico: https://www.ica.org/standards/RiC/ontology#
+schema: https://schema.org/
+sh: http://www.w3.org/ns/shacl#
+skos: http://www.w3.org/2004/02/skos/core#
+sosa: http://www.w3.org/ns/sosa/
+ssn: http://www.w3.org/ns/ssn/
+time: http://www.w3.org/2006/time#
+vann: http://purl.org/vocab/vann/
+vd: https://carlamenegat.github.io/VarelaDigital/
+void: http://rdfs.org/ns/void#
+wgs: https://www.w3.org/2003/01/geo/wgs84_pos#
+xml: http://www.w3.org/XML/1998/namespace
+xsd: http://www.w3.org/2001/XMLSchema#
+</pre>
+
+    <h2>Terms</h2>
+
+    
+      <table>
+        <thead>
+          <tr>
+            <th>Term</th>
+            <th>Description</th>
+            <th>Type / Domain / Range</th>
+          </tr>
+        </thead>
+        <tbody>
+          
+          <tr id="alignedWith">
+            <td>
+              <div><strong>hrao:alignedWith</strong></div>
+              <div class="muted"><code class="mono">https://carlamenegat.github.io/hrao/hrao#alignedWith</code></div>
+            </td>
+
+            <td>
+              
+                Links a person to an organization or collective they are aligned with.
+              
+            </td>
+
+            <td>
+              <div>
+                <span class="pill">owl:ObjectProperty</span>
+                
+                
+              </div>
+
+              <div><strong>Domain</strong>: <code class="mono">http://xmlns.com/foaf/0.1/Person</code></div>
+              <div><strong>Range</strong>: <code class="mono">http://xmlns.com/foaf/0.1/Organization</code></div>
+              
+            </td>
+          </tr>
+          
+          <tr id="causedDeathOf">
+            <td>
+              <div><strong>hrao:causedDeathOf</strong></div>
+              <div class="muted"><code class="mono">https://carlamenegat.github.io/hrao/hrao#causedDeathOf</code></div>
+            </td>
+
+            <td>
+              
+                Links a person to an agent whose death they caused.
+              
+            </td>
+
+            <td>
+              <div>
+                <span class="pill">owl:ObjectProperty</span>
+                
+                
+              </div>
+
+              <div><strong>Domain</strong>: <code class="mono">http://xmlns.com/foaf/0.1/Person</code></div>
+              <div><strong>Range</strong>: <code class="mono">http://xmlns.com/foaf/0.1/Agent</code></div>
+              
+            </td>
+          </tr>
+          
+          <tr id="commanded">
+            <td>
+              <div><strong>hrao:commanded</strong></div>
+              <div class="muted"><code class="mono">https://carlamenegat.github.io/hrao/hrao#commanded</code></div>
+            </td>
+
+            <td>
+              
+                Links a person who commanded to the person who was commanded.
+              
+            </td>
+
+            <td>
+              <div>
+                <span class="pill">owl:ObjectProperty</span>
+                
+                
+              </div>
+
+              <div><strong>Domain</strong>: <code class="mono">http://xmlns.com/foaf/0.1/Person</code></div>
+              <div><strong>Range</strong>: <code class="mono">http://xmlns.com/foaf/0.1/Person</code></div>
+              
+            </td>
+          </tr>
+          
+          <tr id="compadreOf">
+            <td>
+              <div><strong>hrao:compadreOf</strong></div>
+              <div class="muted"><code class="mono">https://carlamenegat.github.io/hrao/hrao#compadreOf</code></div>
+            </td>
+
+            <td>
+              
+                Links two people connected by a compadrio relation.
+              
+            </td>
+
+            <td>
+              <div>
+                <span class="pill">owl:ObjectProperty</span>
+                
+                
+              </div>
+
+              <div><strong>Domain</strong>: <code class="mono">http://xmlns.com/foaf/0.1/Person</code></div>
+              <div><strong>Range</strong>: <code class="mono">http://xmlns.com/foaf/0.1/Person</code></div>
+              
+            </td>
+          </tr>
+          
+          <tr id="participatedInEvent">
+            <td>
+              <div><strong>hrao:participatedInEvent</strong></div>
+              <div class="muted"><code class="mono">https://carlamenegat.github.io/hrao/hrao#participatedInEvent</code></div>
+            </td>
+
+            <td>
+              
+                Links a person to an event in which they participated.
+              
+            </td>
+
+            <td>
+              <div>
+                <span class="pill">owl:ObjectProperty</span>
+                
+                
+              </div>
+
+              <div><strong>Domain</strong>: <code class="mono">http://xmlns.com/foaf/0.1/Person</code></div>
+              <div><strong>Range</strong>: <code class="mono">https://www.ica.org/standards/RiC/ontology#Event</code></div>
+              
+            </td>
+          </tr>
+          
+          <tr id="requestedIntercession">
+            <td>
+              <div><strong>hrao:requestedIntercession</strong></div>
+              <div class="muted"><code class="mono">https://carlamenegat.github.io/hrao/hrao#requestedIntercession</code></div>
+            </td>
+
+            <td>
+              
+                Links a person to another person from whom they requested intercession.
+              
+            </td>
+
+            <td>
+              <div>
+                <span class="pill">owl:ObjectProperty</span>
+                
+                
+              </div>
+
+              <div><strong>Domain</strong>: <code class="mono">http://xmlns.com/foaf/0.1/Person</code></div>
+              <div><strong>Range</strong>: <code class="mono">http://xmlns.com/foaf/0.1/Person</code></div>
+              
+            </td>
+          </tr>
+          
+          <tr id="servedUnder">
+            <td>
+              <div><strong>hrao:servedUnder</strong></div>
+              <div class="muted"><code class="mono">https://carlamenegat.github.io/hrao/hrao#servedUnder</code></div>
+            </td>
+
+            <td>
+              
+                Links a person to the superior person they served under.
+              
+            </td>
+
+            <td>
+              <div>
+                <span class="pill">owl:ObjectProperty</span>
+                
+                
+              </div>
+
+              <div><strong>Domain</strong>: <code class="mono">http://xmlns.com/foaf/0.1/Person</code></div>
+              <div><strong>Range</strong>: <code class="mono">http://xmlns.com/foaf/0.1/Person</code></div>
+              
+            </td>
+          </tr>
+          
+          <tr id="subordinateTo">
+            <td>
+              <div><strong>hrao:subordinateTo</strong></div>
+              <div class="muted"><code class="mono">https://carlamenegat.github.io/hrao/hrao#subordinateTo</code></div>
+            </td>
+
+            <td>
+              
+                Links a person to the person/agent they were subordinate to.
+              
+            </td>
+
+            <td>
+              <div>
+                <span class="pill">owl:ObjectProperty</span>
+                
+                
+              </div>
+
+              <div><strong>Domain</strong>: <code class="mono">http://xmlns.com/foaf/0.1/Person</code></div>
+              <div><strong>Range</strong>: <code class="mono">http://xmlns.com/foaf/0.1/Person</code></div>
+              
+            </td>
+          </tr>
+          
+          <tr id="wasImprisonedBy">
+            <td>
+              <div><strong>hrao:wasImprisonedBy</strong></div>
+              <div class="muted"><code class="mono">https://carlamenegat.github.io/hrao/hrao#wasImprisonedBy</code></div>
+            </td>
+
+            <td>
+              
+                Links a person to the agent responsible for their imprisonment.
+              
+            </td>
+
+            <td>
+              <div>
+                <span class="pill">owl:ObjectProperty</span>
+                
+                
+              </div>
+
+              <div><strong>Domain</strong>: <code class="mono">http://xmlns.com/foaf/0.1/Person</code></div>
+              <div><strong>Range</strong>: <code class="mono">http://xmlns.com/foaf/0.1/Agent</code></div>
+              
+            </td>
+          </tr>
+          
+        </tbody>
+      </table>
+    
+  </main>
+</body>
+</html>
