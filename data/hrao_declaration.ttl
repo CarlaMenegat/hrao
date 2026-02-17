@@ -60,9 +60,10 @@ hrao:participatedInEvent a owl:ObjectProperty ;
 
 hrao:compadreOf a owl:ObjectProperty ;
   rdfs:label "compadre of"@en ;
-  rdfs:comment "Links two people connected by a compadrio relation."@en ;
+  rdfs:comment "Represents a ritual kinship relation (compadrio) between two persons, historically grounded in Catholic social practices and carrying social and symbolic obligations."@en ;
   rdfs:domain foaf:Person ;
-  rdfs:range foaf:Person .
+  rdfs:range foaf:Person 
+  owl:SymmetricProperty.
 
 hrao:requestedIntercession a owl:ObjectProperty ;
   rdfs:label "requested intercession"@en ;
