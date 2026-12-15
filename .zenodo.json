@@ -1,0 +1,24 @@
+{
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Menegat, Carla",
+      "affiliation": "Instituto Federal Sul-rio-grandense (IFSul)",
+      "orcid": "0000-0001-7602-6416"
+    }
+  ],
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "language": "eng",
+  "title": "HRAO: Historical Relationships and Agency Ontology",
+  "description": "<p>An OWL/RDF vocabulary for describing historical relationships and agency in nineteenth-century Latin America, developed for the Varela Digital project.</p>",
+  "keywords": [
+    "ontology",
+    "OWL",
+    "RDF",
+    "Digital Humanities",
+    "Latin America",
+    "nineteenth century",
+    "historical relationships"
+  ]
+}
